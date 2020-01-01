@@ -9,6 +9,17 @@ There is support for the following back-ends:
 
 To build regfmount see [Building](https://github.com/libyal/libregf/wiki/Building).
 
+# Mounting
+To mount a REGF file:
+```
+regfmount SYSTEM.DAT /mnt/fuse
+```
+
+This will expose directories and files that provide the items contained in the REGF file.
+```
+/mnt/fuse/ControlSet001
+```
+
 If you get the error:
 ```
 No sub system to mount REGF.
@@ -34,6 +45,19 @@ user_allow_other
 Pass "allow_root" to the fuse sub system using the regfmount -X option:
 ```
 regfmount -X allow_root SYSTEM.DAT /mnt/fuse
+```
+
+## Windows
+To mount a REGF file on Windows:
+```
+regfmount SYSTEM.DAT x:
+```
+
+At the moment the regfmount keeps a hold on the console.
+
+This will expose directories and files that provide the items contained in the REGF file.
+```
+X:\ControlSet001
 ```
 
 # Unmounting

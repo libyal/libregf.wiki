@@ -2,12 +2,10 @@ libregf is a library to access the Windows NT Registry File (REGF) format.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
 Planned:
-
 
 * Dokan support
 * Multi-threading support

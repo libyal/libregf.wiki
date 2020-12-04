@@ -5,6 +5,11 @@ Project information:
 * Status: alpha
 * Licence: LGPLv3+
 
+Planned:
+
+* Dokan support
+* Multi-threading support
+
 For more information see:
 
 * [How to build from source](https://github.com/libyal/libregf/wiki/Building)

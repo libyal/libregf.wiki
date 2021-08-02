@@ -25,7 +25,7 @@ Since pyregf is a wrapper around libregf it does not have a separate version.
 
 # Open a file
 
-## Open a file using a path
+## Open a file by path
 
 ```
 regf_file = pyregf.file()
@@ -73,7 +73,7 @@ root_key = regf_file.get_root_key()
 regf_file.close()
 ```
 
-## Retrieve a key by a path
+## Retrieve key by path
 
 ```
 regf_file = pyregf.file()
@@ -87,7 +87,7 @@ key = regf_file.get_key_by_path("\\Software\\Microsoft\\Windows\\CurrentVersion"
 regf_file.close()
 ```
 
-Note that the path is relative to the root of the the file.
+Note that the path is relative to the root key in the file.
 
 # Also see
 

@@ -26,6 +26,7 @@ There are also multiple test profiles:
 * libregf
 * pyregf
 * regfinfo
+* regfinfo_hierarchy
 * regfexport
 
 

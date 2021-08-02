@@ -23,7 +23,7 @@ pyregf.get_version()
 This will return a textual string (Unicode) that contains the libregf version.
 Since pyregf is a wrapper around libregf it does not have a separate version.
 
-# Open a file
+# Open file
 
 ## Open a file by path
 
@@ -37,8 +37,7 @@ regf_file.open("NTUSER.DAT")
 regf_file.close()
 ```
 
-The explicit call to regf_file.close() is not required.
-Close only must be called once all operations on the file have been completed.
+The explicit call to regf_file.close() is not required. Close only must be called once all operations on the file have been completed.
 
 ## Open a file using a file-like object
 
@@ -54,8 +53,7 @@ regf_file.open_file_object(file_object)
 regf_file.close()
 ```
 
-The explicit call to regf_file.close() is not required.
-Close only must be called once all operations on the file have been completed and will not close the file-like object itself.
+The explicit call to regf_file.close() is not required. Close only must be called once all operations on the file have been completed and will not close the file-like object itself.
 
 # Retrieve keys
 
@@ -73,7 +71,7 @@ root_key = regf_file.get_root_key()
 regf_file.close()
 ```
 
-## Retrieve key by path
+## Retrieve a key by path
 
 ```
 regf_file = pyregf.file()

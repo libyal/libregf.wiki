@@ -14,5 +14,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libregf/wiki/Building)
 * [Downloads](https://github.com/libyal/libregf/releases)
-* [Documentation](https://github.com/libyal/libregf/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libregf/tree/main/documentation)
 

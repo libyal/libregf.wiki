@@ -73,7 +73,7 @@ root_key = regf_file.get_root_key()
 regf_file.close()
 ```
 
-## Retrieve a key by a key path
+## Retrieve a key by a path
 
 ```
 regf_file = pyregf.file()
@@ -86,6 +86,8 @@ key = regf_file.get_key_by_path("\\Software\\Microsoft\\Windows\\CurrentVersion"
 
 regf_file.close()
 ```
+
+Note that the path is relative to the root of the the file.
 
 # Also see
 
